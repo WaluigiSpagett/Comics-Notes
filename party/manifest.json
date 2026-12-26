@@ -3,7 +3,7 @@
     "partyId": "9ba7564b-b01",
     "partyName": "Mya and Will's super cool reading club",
     "createdAtEpochMs": 1798288334799,
-    "updatedAtEpochMs": 1798288337195,
+    "updatedAtEpochMs": 1798288603643,
     "sharedSources": [],
     "members": [
         {
@@ -12,6 +12,13 @@
             "displayName": "Will",
             "pinColorHex": 4292421158,
             "joinedAtEpochMs": 1798288334799
+        },
+        {
+            "rejoinCode": "MYA3-3080",
+            "authorId": "feff391a-a",
+            "displayName": "Mya <3",
+            "pinColorHex": 4292552567,
+            "joinedAtEpochMs": 1798288602527
         }
     ]
 }
