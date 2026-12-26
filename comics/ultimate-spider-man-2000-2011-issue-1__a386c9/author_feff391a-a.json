@@ -1,0 +1,25 @@
+{
+    "schemaVersion": 1,
+    "partyId": "9ba7564b-b01",
+    "comicSlug": "ultimate-spider-man-2000-2011-issue-1__a386c9",
+    "authorId": "feff391a-a",
+    "authorName": "Mya <3",
+    "updatedAtEpochMs": 1798288626538,
+    "notes": [],
+    "replies": [
+        {
+            "id": "3472d646-cce2-4dc7-b567-6cbfcbc54a4f",
+            "noteId": "7abd50d3-173e-4fa7-9e2a-48382f132fb3",
+            "partyId": "9ba7564b-b01",
+            "comicSlug": "ultimate-spider-man-2000-2011-issue-1__a386c9",
+            "authorId": "feff391a-a",
+            "authorName": "Mya <3",
+            "authorColorHex": 4292552567,
+            "body": "hiii",
+            "createdAtEpochMs": 1798288626538,
+            "updatedAtEpochMs": 1798288626538,
+            "deletedAtEpochMs": null
+        }
+    ],
+    "reactions": []
+}
