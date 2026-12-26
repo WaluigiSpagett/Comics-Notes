@@ -1,0 +1,17 @@
+{
+    "schemaVersion": 1,
+    "partyId": "9ba7564b-b01",
+    "partyName": "Mya and Will's super cool reading club",
+    "createdAtEpochMs": 1798288334799,
+    "updatedAtEpochMs": 1798288337195,
+    "sharedSources": [],
+    "members": [
+        {
+            "rejoinCode": "WILL-3315",
+            "authorId": "4e56538c-d",
+            "displayName": "Will",
+            "pinColorHex": 4292421158,
+            "joinedAtEpochMs": 1798288334799
+        }
+    ]
+}
