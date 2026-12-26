@@ -3,7 +3,7 @@
     "partyId": "9ba7564b-b01",
     "authorId": "feff391a-a",
     "authorName": "Mya <3",
-    "updatedAtEpochMs": 1798307585166,
+    "updatedAtEpochMs": 1798307591575,
     "comics": [
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#22",
@@ -13,6 +13,150 @@
             "totalPages": 0,
             "isRead": true,
             "updatedAtEpochMs": 1798307585166
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#21",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 7 (Part 2)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307585499
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#20",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 7 (Part 1)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307585761
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#19",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 6 (Part 3)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307586772
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#18",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 6 (Part 2)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307587032
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#17",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 6 (Part 1)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307587389
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#16",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 5 (Part 3)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307587659
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#15",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 5 (Part 2)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307588504
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#14",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 5 (Part 1)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307588713
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#13",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 4 (Part 3)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307589007
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#12",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 4 (Part 2)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307589292
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#11",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 4 (Part 1)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307590079
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#10",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 3 (Part 3)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307590375
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#9",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 3 (Part 2)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307590660
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#8",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 3 (Part 1)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307590910
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#7",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 2 (Part 3)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307591247
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#6",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _TPB 2 (Part 2)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798307591575
         },
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#5",
