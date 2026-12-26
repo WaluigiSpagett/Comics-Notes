@@ -4,8 +4,32 @@
     "comicSlug": "ultimate-spider-man-2000-2011-issue-1__a386c9",
     "authorId": "feff391a-a",
     "authorName": "Mya <3",
-    "updatedAtEpochMs": 1798288626538,
-    "notes": [],
+    "updatedAtEpochMs": 1798289344208,
+    "notes": [
+        {
+            "id": "938a9308-0d8a-49da-ab08-29fd532b95a7",
+            "partyId": "9ba7564b-b01",
+            "comicSlug": "ultimate-spider-man-2000-2011-issue-1__a386c9",
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#1",
+            "fileFingerprint": null,
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _Annual 1",
+            "pageIndex": 0,
+            "xNorm": 0.16281196,
+            "yNorm": 0.78325033,
+            "widthNorm": 0.44,
+            "pageVisualHash": 7670870605001806888,
+            "patchVisualHash": -4371586480210629445,
+            "authorId": "feff391a-a",
+            "authorName": "Mya <3",
+            "authorColorHex": 4292552567,
+            "body": "I love you baby",
+            "inkStrokes": [],
+            "createdAtEpochMs": 1798289344208,
+            "updatedAtEpochMs": 1798289344208,
+            "deletedAtEpochMs": null
+        }
+    ],
     "replies": [
         {
             "id": "3472d646-cce2-4dc7-b567-6cbfcbc54a4f",
