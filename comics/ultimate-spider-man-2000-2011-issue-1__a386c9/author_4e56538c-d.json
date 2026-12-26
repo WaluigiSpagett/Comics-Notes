@@ -1,0 +1,35 @@
+{
+    "schemaVersion": 1,
+    "partyId": "9ba7564b-b01",
+    "comicSlug": "ultimate-spider-man-2000-2011-issue-1__a386c9",
+    "authorId": "4e56538c-d",
+    "authorName": "Will",
+    "updatedAtEpochMs": 1798288411622,
+    "notes": [
+        {
+            "id": "7abd50d3-173e-4fa7-9e2a-48382f132fb3",
+            "partyId": "9ba7564b-b01",
+            "comicSlug": "ultimate-spider-man-2000-2011-issue-1__a386c9",
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#1",
+            "fileFingerprint": null,
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _Annual 1",
+            "pageIndex": 0,
+            "xNorm": 0.56,
+            "yNorm": 0.23346409,
+            "widthNorm": 0.44,
+            "pageVisualHash": 7670870605001806888,
+            "patchVisualHash": -6403214121417127462,
+            "authorId": "4e56538c-d",
+            "authorName": "Will",
+            "authorColorHex": 4292421158,
+            "body": "testing testing 1 2 3",
+            "inkStrokes": [],
+            "createdAtEpochMs": 1798288411622,
+            "updatedAtEpochMs": 1798288411622,
+            "deletedAtEpochMs": null
+        }
+    ],
+    "replies": [],
+    "reactions": []
+}
