@@ -1,0 +1,4437 @@
+{
+    "schemaVersion": 1,
+    "partyId": "9ba7564b-b01",
+    "authorId": "4e56538c-d",
+    "authorName": "Will",
+    "updatedAtEpochMs": 1798289391559,
+    "comics": [
+        {
+            "canonicalIssueKey": "berserk#0.01",
+            "seriesTitle": "Berserk",
+            "issueLabel": "Chapter 0.01",
+            "maxPageRead": 5,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288007957
+        },
+        {
+            "canonicalIssueKey": "berserk#0",
+            "seriesTitle": "Berserk",
+            "issueLabel": "Chapter 0",
+            "maxPageRead": 46,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1732107630632
+        },
+        {
+            "canonicalIssueKey": "plastic-man-no-more-2024#2",
+            "seriesTitle": "Plastic Man No More! (2024-)",
+            "issueLabel": "#2",
+            "maxPageRead": 37,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1728386487538
+        },
+        {
+            "canonicalIssueKey": "plastic-man-no-more-2024#1",
+            "seriesTitle": "Plastic Man No More! (2024-)",
+            "issueLabel": "#1",
+            "maxPageRead": 36,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1728385934409
+        },
+        {
+            "canonicalIssueKey": "god-somewhere#tpb",
+            "seriesTitle": "A God Somewhere",
+            "issueLabel": "TPB",
+            "maxPageRead": 192,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703546767748
+        },
+        {
+            "canonicalIssueKey": "g-o-d-s#2",
+            "seriesTitle": "G.O.D.S.",
+            "issueLabel": "Issue #2",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703717348728
+        },
+        {
+            "canonicalIssueKey": "g-o-d-s#1",
+            "seriesTitle": "G.O.D.S.",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 62,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703546601512
+        },
+        {
+            "canonicalIssueKey": "g-o-d-s#3",
+            "seriesTitle": "G.O.D.S.",
+            "issueLabel": "Issue #3",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703717343588
+        },
+        {
+            "canonicalIssueKey": "invincible#144",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #144",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#143",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #143",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#142",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #142",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#141",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #141",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#140",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #140",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#139",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #139",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#138",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #138",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#137",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #137",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#136",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #136",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#135",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #135",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#134",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #134",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#133",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #133",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#132",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #132",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#131",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #131",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#130",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #130",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#129",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #129",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1697139702876
+        },
+        {
+            "canonicalIssueKey": "invincible#128",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #128",
+            "maxPageRead": 4,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1697139722423
+        },
+        {
+            "canonicalIssueKey": "invincible#127",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #127",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#126",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #126",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#125",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #125",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#124",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #124",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#123",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #123",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#122",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #122",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1697139709860
+        },
+        {
+            "canonicalIssueKey": "invincible#121",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #121",
+            "maxPageRead": 4,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1697139728522
+        },
+        {
+            "canonicalIssueKey": "invincible#120",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #120",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#119",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #119",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#118",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #118",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#117",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #117",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#116",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #116",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#115",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #115",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#114",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #114",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#113",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #113",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008019
+        },
+        {
+            "canonicalIssueKey": "invincible#112",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #112",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#111",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #111",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#110",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #110",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#109",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #109",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#108",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #108",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#107",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #107",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#106",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #106",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#105",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #105",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#104",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #104",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#103",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #103",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#102",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #102",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#101",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #101",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#100",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #100",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#99",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #99",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#98",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #98",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#97",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #97",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#96",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #96",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#95",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #95",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#94",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #94",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#93",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #93",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#92",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #92",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#91",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #91",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#90",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #90",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#89",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #89",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#88",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #88",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#87",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #87",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#86",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #86",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#85",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #85",
+            "maxPageRead": 2,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1701162290120
+        },
+        {
+            "canonicalIssueKey": "invincible#84",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #84",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#83",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #83",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#82",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #82",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#81",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #81",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#80",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #80",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#79",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #79",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#78",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #78",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#77",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #77",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#76",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #76",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#75",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #75",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#74",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #74",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#73",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #73",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#72",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #72",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#71",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #71",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#70",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #70",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#69",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #69",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#68",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #68",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#67",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #67",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#66",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #66",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#65",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #65",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#64",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #64",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#63",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #63",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#62",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #62",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#61",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #61",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#60",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #60",
+            "maxPageRead": 15,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707825815153
+        },
+        {
+            "canonicalIssueKey": "invincible#59",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #59",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#58",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #58",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#57",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #57",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008020
+        },
+        {
+            "canonicalIssueKey": "invincible#56",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #56",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#55",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #55",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#54",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #54",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#53",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #53",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#52",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #52",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#51",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #51",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#50",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #50",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#49",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #49",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#48",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #48",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#47",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #47",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#46",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #46",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#45",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #45",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#44",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #44",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#43",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #43",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#42",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #42",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#41",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #41",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#40",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #40",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#39",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #39",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#38",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #38",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#37",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #37",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#36",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #36",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#35",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #35",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#34",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #34",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#33",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #33",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#32",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #32",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#31",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #31",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1702843767997
+        },
+        {
+            "canonicalIssueKey": "invincible#30",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #30",
+            "maxPageRead": 21,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1702843766823
+        },
+        {
+            "canonicalIssueKey": "invincible#29",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #29",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#28",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #28",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#27",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #27",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#26",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #26",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#25",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #25",
+            "maxPageRead": 1,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176596034
+        },
+        {
+            "canonicalIssueKey": "invincible#24",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #24",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176594258
+        },
+        {
+            "canonicalIssueKey": "invincible#23",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #23",
+            "maxPageRead": 19,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1700255825448
+        },
+        {
+            "canonicalIssueKey": "invincible#22",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #22",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1700255809987
+        },
+        {
+            "canonicalIssueKey": "invincible#21",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #21",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176535860
+        },
+        {
+            "canonicalIssueKey": "invincible#20",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #20",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176523668
+        },
+        {
+            "canonicalIssueKey": "invincible#19",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #19",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176513186
+        },
+        {
+            "canonicalIssueKey": "invincible#18",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #18",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176499545
+        },
+        {
+            "canonicalIssueKey": "invincible#17",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #17",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176484176
+        },
+        {
+            "canonicalIssueKey": "invincible#16",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #16",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176454728
+        },
+        {
+            "canonicalIssueKey": "invincible#15",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #15",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1699176422523
+        },
+        {
+            "canonicalIssueKey": "invincible#14",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #14",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#13",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #13",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#12",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #12",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#11",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #11",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#10",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #10",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#9",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #9",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#8",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #8",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#7",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #7",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#6",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #6",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#5",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #5",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#4",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #4",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#3",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #3",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#2",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #2",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008021
+        },
+        {
+            "canonicalIssueKey": "invincible#1",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 1,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703717417705
+        },
+        {
+            "canonicalIssueKey": "invincible#0",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "Issue #0",
+            "maxPageRead": 17,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703717415896
+        },
+        {
+            "canonicalIssueKey": "invincible#25",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 25 - The End of All Things Part Two",
+            "maxPageRead": 4,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703717387989
+        },
+        {
+            "canonicalIssueKey": "invincible#24",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 24 - The End Of All Things Part One",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#23",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 23 - Full House",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#22",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 22 - Reboot",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#21",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 21 - Modern Family",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#20",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 20 - Friends",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#19",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 19 - The War at Home",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#18",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 18 - Death of Everyone",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#17",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 17 - What's Happening",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#16",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 16 - Family Ties",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#15",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 15 - Get Smart",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#14",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 14 - The Viltrumite War",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#13",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 13 - Growing Pains",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#12",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 12 - Still Standing",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#11",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 11 - Happy Days",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#10",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 10 - Who's the Boss",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#9",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 9 - Out of This World",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#8",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 8 - My Favorite Martian",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#7",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 7 - Threes Company",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#6",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 6 - A Different World",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#5",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 5 - The Facts of Life",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#4",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 4 - Head of The Class",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#3",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 3 - Perfect Strangers",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#2",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 2 - Eight is Enough",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "invincible#1",
+            "seriesTitle": "Invincible (2003)",
+            "issueLabel": "TPB 1 - Family matters",
+            "maxPageRead": 11,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703352812524
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#1",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.1 - Mechanism",
+            "maxPageRead": 6,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1676575804030
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#1",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.1 - Departure",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1676575840922
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#1",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.1 - Mechanisms",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#2",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.2 - The Japanese Person on Hawai'i Island",
+            "maxPageRead": 17,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1684396137622
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#2",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.2 - South King Street",
+            "maxPageRead": 41,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1679070722384
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#2",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.2 - The Japanese Person on Hawaiʻi Island",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#4",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.4 - The Villa on the Island of Hawai'i Part 2",
+            "maxPageRead": 1,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1685001555333
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#4",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.4 - VS. Rohan Kishibe",
+            "maxPageRead": 36,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1685001551846
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#3",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.3 - Search the Mansion for the Diamond!",
+            "maxPageRead": 39,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1685001306697
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#3",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.3 - The Villa on the Island of Hawai'i Part 1",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#3",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.3 - Search for the Diamond in the Mansion",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#5",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Ch.5 - November Rain",
+            "maxPageRead": 1,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689353075210
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#5",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Ch.5 - November Rain",
+            "maxPageRead": 39,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689353073580
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#5",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Ch.5 - November Rain",
+            "maxPageRead": 16,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1691273138917
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#4",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Vol.1 Ch.4 - vs. Rohan Kishibe",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#6",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Ch.6 - Jungle Warfare Part 1",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1691273206663
+        },
+        {
+            "canonicalIssueKey": "jojo-s-bizarre-adventure-part-9-the-jojolands#8",
+            "seriesTitle": "JoJo's Bizarre Adventure Part 9 - The JOJOLands",
+            "issueLabel": "Ch.8 - Let's Go Look at Expensive Watches",
+            "maxPageRead": 15,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008022
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#12",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #12",
+            "maxPageRead": 19,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706909645312
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#11",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #11",
+            "maxPageRead": 13,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706909659867
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#10",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #10",
+            "maxPageRead": 19,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689373545770
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#9",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #9",
+            "maxPageRead": 18,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689373300852
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#8",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #8",
+            "maxPageRead": 20,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689366806012
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#7",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #7",
+            "maxPageRead": 20,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689366573893
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#6",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #6",
+            "maxPageRead": 18,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689363713940
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#5",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #5",
+            "maxPageRead": 18,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689363527756
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#4",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #4",
+            "maxPageRead": 17,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689363298453
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#3",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #3",
+            "maxPageRead": 18,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689363121986
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#2",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #2",
+            "maxPageRead": 19,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689362855871
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-ma#1",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Ma ...",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Issue #1",
+            "maxPageRead": 20,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1689361931374
+        },
+        {
+            "canonicalIssueKey": "miles-morales-ultimate-spider-man-ultimate-collection#1",
+            "seriesTitle": "Miles Morales: Ultimate Spider-Man Ultimate Collection (2019)",
+            "issueLabel": "Miles Morales: Ultimate Spider-Man Ultimate Collection (2019) #Vol. 1",
+            "maxPageRead": 222,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1687965649105
+        },
+        {
+            "canonicalIssueKey": "nowhere-men#8",
+            "seriesTitle": "Nowhere Men",
+            "issueLabel": "#8",
+            "maxPageRead": 21,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008023
+        },
+        {
+            "canonicalIssueKey": "nowhere-men#7",
+            "seriesTitle": "Nowhere Men",
+            "issueLabel": "#7",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1698487918972
+        },
+        {
+            "canonicalIssueKey": "nowhere-men#6",
+            "seriesTitle": "Nowhere Men",
+            "issueLabel": "#6",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1698224094392
+        },
+        {
+            "canonicalIssueKey": "nowhere-men#5",
+            "seriesTitle": "Nowhere Men",
+            "issueLabel": "#5",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1698223963267
+        },
+        {
+            "canonicalIssueKey": "nowhere-men#4",
+            "seriesTitle": "Nowhere Men",
+            "issueLabel": "#4",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1698223740220
+        },
+        {
+            "canonicalIssueKey": "nowhere-men#3",
+            "seriesTitle": "Nowhere Men",
+            "issueLabel": "#3",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1698223554544
+        },
+        {
+            "canonicalIssueKey": "nowhere-men#2",
+            "seriesTitle": "Nowhere Men",
+            "issueLabel": "#2",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1698223362595
+        },
+        {
+            "canonicalIssueKey": "nowhere-men#1",
+            "seriesTitle": "Nowhere Men",
+            "issueLabel": "#1",
+            "maxPageRead": 27,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1698223195420
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#10",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #10",
+            "maxPageRead": 13,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008023
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#9",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #9",
+            "maxPageRead": 21,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675933376587
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#8",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #8",
+            "maxPageRead": 20,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675933274150
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#7",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #7",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675933100942
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#6",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #6",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675932932187
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#6",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #6_AU",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675932743524
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#5",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #5",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675932630539
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#4",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #4",
+            "maxPageRead": 20,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675932413272
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#3",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #3",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675508107531
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#2",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #2",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675507875900
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#1",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #1",
+            "maxPageRead": 7,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675932406835
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#2",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #_Annual_2",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675932399200
+        },
+        {
+            "canonicalIssueKey": "superior-spider-man#1",
+            "seriesTitle": "Superior Spider-Man (2013)",
+            "issueLabel": "Superior Spider-Man (2013) Issue #_Annual_1",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1675328139302
+        },
+        {
+            "canonicalIssueKey": "walking-dead#57",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #57",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695194035237
+        },
+        {
+            "canonicalIssueKey": "walking-dead#56",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #56",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695194016561
+        },
+        {
+            "canonicalIssueKey": "walking-dead#55",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #55",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695193988897
+        },
+        {
+            "canonicalIssueKey": "walking-dead#54",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #54",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021997393
+        },
+        {
+            "canonicalIssueKey": "walking-dead#53",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #53",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021919976
+        },
+        {
+            "canonicalIssueKey": "walking-dead#52",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #52",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021892922
+        },
+        {
+            "canonicalIssueKey": "walking-dead#51",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #51",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021824186
+        },
+        {
+            "canonicalIssueKey": "walking-dead#50",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #50",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021744445
+        },
+        {
+            "canonicalIssueKey": "walking-dead#49",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #49",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021690149
+        },
+        {
+            "canonicalIssueKey": "walking-dead#48",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #48",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021605903
+        },
+        {
+            "canonicalIssueKey": "walking-dead#47",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #47",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021495734
+        },
+        {
+            "canonicalIssueKey": "walking-dead#46",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #46",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021445529
+        },
+        {
+            "canonicalIssueKey": "walking-dead#45",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #45",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021387798
+        },
+        {
+            "canonicalIssueKey": "walking-dead#44",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #44",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021332413
+        },
+        {
+            "canonicalIssueKey": "walking-dead#43",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #43",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021226873
+        },
+        {
+            "canonicalIssueKey": "walking-dead#42",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #42",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021078793
+        },
+        {
+            "canonicalIssueKey": "walking-dead#41",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #41",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695021011691
+        },
+        {
+            "canonicalIssueKey": "walking-dead#40",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #40",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695020909248
+        },
+        {
+            "canonicalIssueKey": "walking-dead#39",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #39",
+            "maxPageRead": 36,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695020831342
+        },
+        {
+            "canonicalIssueKey": "walking-dead#38",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #38",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695020727501
+        },
+        {
+            "canonicalIssueKey": "walking-dead#37",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #37",
+            "maxPageRead": 33,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695020637684
+        },
+        {
+            "canonicalIssueKey": "walking-dead#36",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #36",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695020583293
+        },
+        {
+            "canonicalIssueKey": "walking-dead#35",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #35",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693987240882
+        },
+        {
+            "canonicalIssueKey": "walking-dead#34",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #34",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693664995553
+        },
+        {
+            "canonicalIssueKey": "walking-dead#33",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #33",
+            "maxPageRead": 35,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693540637510
+        },
+        {
+            "canonicalIssueKey": "walking-dead#32",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #32",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693540098008
+        },
+        {
+            "canonicalIssueKey": "walking-dead#31",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #31",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693539804025
+        },
+        {
+            "canonicalIssueKey": "walking-dead#30",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #30",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693539469241
+        },
+        {
+            "canonicalIssueKey": "walking-dead#29",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #29",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693381403336
+        },
+        {
+            "canonicalIssueKey": "walking-dead#28",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #28",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693381088268
+        },
+        {
+            "canonicalIssueKey": "walking-dead#27",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #27",
+            "maxPageRead": 33,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693380487119
+        },
+        {
+            "canonicalIssueKey": "walking-dead#26",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #26",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693379607127
+        },
+        {
+            "canonicalIssueKey": "walking-dead#25",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #25",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693323782996
+        },
+        {
+            "canonicalIssueKey": "walking-dead#24",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #24",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693321508395
+        },
+        {
+            "canonicalIssueKey": "walking-dead#23",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #23",
+            "maxPageRead": 7,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693323368893
+        },
+        {
+            "canonicalIssueKey": "walking-dead#22",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #22",
+            "maxPageRead": 36,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693319429344
+        },
+        {
+            "canonicalIssueKey": "walking-dead#21",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #21",
+            "maxPageRead": 36,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693318556282
+        },
+        {
+            "canonicalIssueKey": "walking-dead#20",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #20",
+            "maxPageRead": 36,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693318248887
+        },
+        {
+            "canonicalIssueKey": "walking-dead#19",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #19",
+            "maxPageRead": 35,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693316724741
+        },
+        {
+            "canonicalIssueKey": "walking-dead#18",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #18",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693316403772
+        },
+        {
+            "canonicalIssueKey": "walking-dead#17",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #17",
+            "maxPageRead": 5,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693320721725
+        },
+        {
+            "canonicalIssueKey": "walking-dead#16",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #16",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693310308111
+        },
+        {
+            "canonicalIssueKey": "walking-dead#15",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #15",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693310066927
+        },
+        {
+            "canonicalIssueKey": "walking-dead#14",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #14",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693309340919
+        },
+        {
+            "canonicalIssueKey": "walking-dead#13",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #13",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693298458533
+        },
+        {
+            "canonicalIssueKey": "walking-dead#12",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #12",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693236431170
+        },
+        {
+            "canonicalIssueKey": "walking-dead#11",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #11",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693236045649
+        },
+        {
+            "canonicalIssueKey": "walking-dead#10",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #10",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693235526627
+        },
+        {
+            "canonicalIssueKey": "walking-dead#9",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #9",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693234936583
+        },
+        {
+            "canonicalIssueKey": "walking-dead#8",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #8",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693234680174
+        },
+        {
+            "canonicalIssueKey": "walking-dead#7",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #7",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693234113251
+        },
+        {
+            "canonicalIssueKey": "walking-dead#6",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #6",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693231889516
+        },
+        {
+            "canonicalIssueKey": "walking-dead#5",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #5",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693231601795
+        },
+        {
+            "canonicalIssueKey": "walking-dead#4",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #4",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693167225642
+        },
+        {
+            "canonicalIssueKey": "walking-dead#3",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #3",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693166574801
+        },
+        {
+            "canonicalIssueKey": "walking-dead#2",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #2",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693166142950
+        },
+        {
+            "canonicalIssueKey": "walking-dead#1",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693165889074
+        },
+        {
+            "canonicalIssueKey": "walking-dead#2003",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Special - Tyreese Special",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008027
+        },
+        {
+            "canonicalIssueKey": "walking-dead#2003",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Special - The Governor Special",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008027
+        },
+        {
+            "canonicalIssueKey": "walking-dead#2003",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Special - Michonne Special",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008027
+        },
+        {
+            "canonicalIssueKey": "walking-dead#1",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Special - 1 - 10th Anniversary Edition",
+            "maxPageRead": 50,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693231069491
+        },
+        {
+            "canonicalIssueKey": "walking-dead#1",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "Script Book 01",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008027
+        },
+        {
+            "canonicalIssueKey": "walking-dead#2003",
+            "seriesTitle": "The Walking Dead (2003)",
+            "issueLabel": "All Out War Artist Proof Edition",
+            "maxPageRead": 1,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1693197931110
+        },
+        {
+            "canonicalIssueKey": "ultimates-3#5",
+            "seriesTitle": "Ultimates 3",
+            "issueLabel": "Issue #5",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709929471076
+        },
+        {
+            "canonicalIssueKey": "ultimates-3#4",
+            "seriesTitle": "Ultimates 3",
+            "issueLabel": "Issue #4",
+            "maxPageRead": 21,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709928810954
+        },
+        {
+            "canonicalIssueKey": "ultimates-3#3",
+            "seriesTitle": "Ultimates 3",
+            "issueLabel": "Issue #3",
+            "maxPageRead": 20,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709928623685
+        },
+        {
+            "canonicalIssueKey": "ultimates-3#2",
+            "seriesTitle": "Ultimates 3",
+            "issueLabel": "Issue #2",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709928322604
+        },
+        {
+            "canonicalIssueKey": "ultimates-3#1",
+            "seriesTitle": "Ultimates 3",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 21,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709927553179
+        },
+        {
+            "canonicalIssueKey": "void-rivals#4",
+            "seriesTitle": "Void Rivals",
+            "issueLabel": "Issue #4",
+            "maxPageRead": 5,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008028
+        },
+        {
+            "canonicalIssueKey": "void-rivals#3",
+            "seriesTitle": "Void Rivals",
+            "issueLabel": "Issue #3",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1697008628348
+        },
+        {
+            "canonicalIssueKey": "void-rivals#2",
+            "seriesTitle": "Void Rivals",
+            "issueLabel": "Issue #2",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1697007581293
+        },
+        {
+            "canonicalIssueKey": "void-rivals#1",
+            "seriesTitle": "Void Rivals",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1697007278205
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#2021",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#Annual 2021",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707343129340
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#42",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#42",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707343085541
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#41",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#41",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707342668984
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#40",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#40",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707342441176
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#39",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#39",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707342299919
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#38",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#38",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707342091618
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#37",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#37",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707341895376
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#36",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#36",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707340269373
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#35",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#35",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707340026865
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#34",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#34",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707339807715
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#33",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#33",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707339627777
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#32",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#32",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707339403874
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#31",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#31",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707339156741
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#30",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#30",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707338986559
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#29",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#29",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707338201667
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#28",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#28",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707337928765
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#27",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#27",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707336734823
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#26",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#26",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707336425723
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#25",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#25",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707336253240
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#24",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#24.",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008028
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#23",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#23",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707253252006
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#22",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#22",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707253169352
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#21",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#21",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707252905393
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#20",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#20",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707252725447
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#19",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#19",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707252495280
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#18",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#18",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707252206014
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#17",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#17",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707169508622
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#16",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#16",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707168737148
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#15",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#15",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707168396377
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#14",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#14",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707167912901
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#13",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#13",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707166967128
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#12",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#12",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707166639254
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#11",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#11",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707166349286
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#10",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#10",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707084066056
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#9",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#9",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707082090700
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#8",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#8",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707081781483
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#7",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#7",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707081577959
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#6",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#6",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707081263389
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#5",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#5",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707080635102
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#4",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#4",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706910996585
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#3",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#3",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706910696477
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#2",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#2",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706910369910
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man-2018#1",
+            "seriesTitle": "Miles Morales: Spider-Man (2018-)",
+            "issueLabel": "#1",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706910039810
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#25",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Issue #25",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008028
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#24",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Issue #24",
+            "maxPageRead": 3,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707336101765
+        },
+        {
+            "canonicalIssueKey": "ultimates-2-2016#1",
+            "seriesTitle": "Ultimates 2 (2016-)",
+            "issueLabel": "#1",
+            "maxPageRead": 4,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008029
+        },
+        {
+            "canonicalIssueKey": "ultimates-by-al-ewing-the-complete-collection#2021",
+            "seriesTitle": "Ultimates By Al Ewing: The Complete Collection (2021)",
+            "issueLabel": "#Omnibus",
+            "maxPageRead": 54,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008029
+        },
+        {
+            "canonicalIssueKey": "spider-woman#3",
+            "seriesTitle": "Spider-Woman (2009)",
+            "issueLabel": "Issue #3",
+            "maxPageRead": 1,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008029
+        },
+        {
+            "canonicalIssueKey": "spider-woman#2",
+            "seriesTitle": "Spider-Woman (2009)",
+            "issueLabel": "Issue #2",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709329517848
+        },
+        {
+            "canonicalIssueKey": "spider-woman#1",
+            "seriesTitle": "Spider-Woman (2009)",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 27,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709328812442
+        },
+        {
+            "canonicalIssueKey": "ultimates#13",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #13",
+            "maxPageRead": 41,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709504796198
+        },
+        {
+            "canonicalIssueKey": "ultimates#12",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #12",
+            "maxPageRead": 27,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709503837842
+        },
+        {
+            "canonicalIssueKey": "ultimates#11",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #11",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709503386445
+        },
+        {
+            "canonicalIssueKey": "ultimates#10",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #10",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709502892760
+        },
+        {
+            "canonicalIssueKey": "ultimates#9",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #9",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709502455898
+        },
+        {
+            "canonicalIssueKey": "ultimates#8",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #8",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709457618796
+        },
+        {
+            "canonicalIssueKey": "ultimates#7",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #7",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709457288087
+        },
+        {
+            "canonicalIssueKey": "ultimates#6",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #6",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709456526372
+        },
+        {
+            "canonicalIssueKey": "ultimates#5",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #5",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709456128656
+        },
+        {
+            "canonicalIssueKey": "ultimates#4",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #4",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709455397165
+        },
+        {
+            "canonicalIssueKey": "ultimates#3",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #3",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709454728563
+        },
+        {
+            "canonicalIssueKey": "ultimates#2",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #2",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709331705338
+        },
+        {
+            "canonicalIssueKey": "ultimates#1",
+            "seriesTitle": "The Ultimates (2002)",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709331155964
+        },
+        {
+            "canonicalIssueKey": "ultimates-2#13",
+            "seriesTitle": "Ultimates 2",
+            "issueLabel": "Issue #13",
+            "maxPageRead": 3,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008030
+        },
+        {
+            "canonicalIssueKey": "ultimates-omnibus#7",
+            "seriesTitle": "Ultimates Omnibus",
+            "issueLabel": "TPB (Part 7)",
+            "maxPageRead": 12,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709924786861
+        },
+        {
+            "canonicalIssueKey": "ultimates-omnibus#6",
+            "seriesTitle": "Ultimates Omnibus",
+            "issueLabel": "TPB (Part 6)",
+            "maxPageRead": 99,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709923467607
+        },
+        {
+            "canonicalIssueKey": "ultimates-omnibus#5",
+            "seriesTitle": "Ultimates Omnibus",
+            "issueLabel": "TPB (Part 5)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709921508645
+        },
+        {
+            "canonicalIssueKey": "ultimates-omnibus#4",
+            "seriesTitle": "Ultimates Omnibus",
+            "issueLabel": "TPB (Part 4)",
+            "maxPageRead": 99,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709587508447
+        },
+        {
+            "canonicalIssueKey": "ultimates-omnibus#3",
+            "seriesTitle": "Ultimates Omnibus",
+            "issueLabel": "TPB (Part 3)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709505220090
+        },
+        {
+            "canonicalIssueKey": "ultimates-omnibus#2",
+            "seriesTitle": "Ultimates Omnibus",
+            "issueLabel": "TPB (Part 2)",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008030
+        },
+        {
+            "canonicalIssueKey": "ultimates-omnibus#1",
+            "seriesTitle": "Ultimates Omnibus",
+            "issueLabel": "TPB (Part 1)",
+            "maxPageRead": 1,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709924778490
+        },
+        {
+            "canonicalIssueKey": "ultimatum#5",
+            "seriesTitle": "Ultimatum",
+            "issueLabel": "Issue #5",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008030
+        },
+        {
+            "canonicalIssueKey": "ultimatum#4",
+            "seriesTitle": "Ultimatum",
+            "issueLabel": "Issue #4",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008030
+        },
+        {
+            "canonicalIssueKey": "ultimatum#3",
+            "seriesTitle": "Ultimatum",
+            "issueLabel": "Issue #3",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008030
+        },
+        {
+            "canonicalIssueKey": "ultimatum#2",
+            "seriesTitle": "Ultimatum",
+            "issueLabel": "Issue #2",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008030
+        },
+        {
+            "canonicalIssueKey": "ultimatum#1",
+            "seriesTitle": "Ultimatum",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 1,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709932145292
+        },
+        {
+            "canonicalIssueKey": "ultimatum#tpb",
+            "seriesTitle": "Ultimatum",
+            "issueLabel": "TPB",
+            "maxPageRead": 117,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709932140521
+        },
+        {
+            "canonicalIssueKey": "dune-the-graphic-novel#1",
+            "seriesTitle": "DUNE: The Graphic Novel (2020)",
+            "issueLabel": "#1",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008030
+        },
+        {
+            "canonicalIssueKey": "dune-the-official-movie-graphic-novel#2022",
+            "seriesTitle": "Dune: The Official Movie Graphic Novel (2022)",
+            "issueLabel": "#GN",
+            "maxPageRead": 12,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008030
+        },
+        {
+            "canonicalIssueKey": "radiant-black#28.5",
+            "seriesTitle": "Radiant Black",
+            "issueLabel": "Issue #28.5",
+            "maxPageRead": 4,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008031
+        },
+        {
+            "canonicalIssueKey": "plastic-man-no-more#1",
+            "seriesTitle": "Plastic Man No More!",
+            "issueLabel": "Issue #1",
+            "maxPageRead": 5,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288008031
+        },
+        {
+            "canonicalIssueKey": "amazing-spider-man#3",
+            "seriesTitle": "The Amazing Spider-Man (1963)",
+            "issueLabel": "The Amazing Spider-Man (1963) _Annual 3",
+            "maxPageRead": 11,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288060359
+        },
+        {
+            "canonicalIssueKey": "amazing-spider-man#2",
+            "seriesTitle": "The Amazing Spider-Man (1963)",
+            "issueLabel": "The Amazing Spider-Man (1963) _Annual 2",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695195007945
+        },
+        {
+            "canonicalIssueKey": "amazing-spider-man#1",
+            "seriesTitle": "The Amazing Spider-Man (1963)",
+            "issueLabel": "The Amazing Spider-Man (1963) _Annual 1",
+            "maxPageRead": 45,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695194830975
+        },
+        {
+            "canonicalIssueKey": "amazing-spider-man#70",
+            "seriesTitle": "The Amazing Spider-Man (1963)",
+            "issueLabel": "The Amazing Spider-Man (1963) Issue #70",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1694943500367
+        },
+        {
+            "canonicalIssueKey": "amazing-spider-man#3",
+            "seriesTitle": "The Amazing Spider-Man (1963)",
+            "issueLabel": "The Amazing Spider-Man (1963) Issue #3",
+            "maxPageRead": 11,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288060359
+        },
+        {
+            "canonicalIssueKey": "amazing-spider-man#2",
+            "seriesTitle": "The Amazing Spider-Man (1963)",
+            "issueLabel": "The Amazing Spider-Man (1963) Issue #2",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695195007945
+        },
+        {
+            "canonicalIssueKey": "amazing-spider-man#1",
+            "seriesTitle": "The Amazing Spider-Man (1963)",
+            "issueLabel": "The Amazing Spider-Man (1963) Issue #1",
+            "maxPageRead": 45,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1695194830975
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#20",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #19",
+            "maxPageRead": 12,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288056715
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#19",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #18",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1729586684511
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#18",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #17",
+            "maxPageRead": 58,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1729586231287
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#17",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #16",
+            "maxPageRead": 20,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1709328056950
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#16",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #15",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1708209348240
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#15",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #14",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707432124709
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#14",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #13",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707431871924
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#13",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #12",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707431573150
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#12",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #11",
+            "maxPageRead": 21,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707431299875
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#11",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #10",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707430961876
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#10",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #9",
+            "maxPageRead": 21,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707430689793
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#9",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #8",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707430445509
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#8",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #7",
+            "maxPageRead": 20,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707430165751
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#7",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #6",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707429990651
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#6",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #5",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707429708317
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#5",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #4",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707429313993
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#4",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #3",
+            "maxPageRead": 21,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707429025452
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#3",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #2",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707428790485
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#2",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Issue #1",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707428566010
+        },
+        {
+            "canonicalIssueKey": "miles-morales-spider-man#1",
+            "seriesTitle": "Miles Morales: Spider-Man (2019)",
+            "issueLabel": "Miles Morales: Spider-Man (2019) Annual 1",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707343674842
+        },
+        {
+            "canonicalIssueKey": "supermassive-2022#1",
+            "seriesTitle": "Supermassive (2022-)",
+            "issueLabel": "Supermassive (2022-) #1",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288088674
+        },
+        {
+            "canonicalIssueKey": "irredeemable-ant-man-2006-2007#1",
+            "seriesTitle": "The Irredeemable Ant-Man (2006-2007)",
+            "issueLabel": "The Irredeemable Ant-Man Issue #1",
+            "maxPageRead": 8,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288061090
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#22",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #22",
+            "maxPageRead": 6,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288062822
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#14",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #14",
+            "maxPageRead": 9,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288062822
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#13",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #13",
+            "maxPageRead": 27,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1741170757037
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#12",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #12",
+            "maxPageRead": 29,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1741170473969
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#11",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #11",
+            "maxPageRead": 27,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1732622773096
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#10",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #10",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1729509691605
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#9",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #9",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1727601130989
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#8",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #8",
+            "maxPageRead": 27,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1727599848363
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#7",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #7",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1727598815449
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#6",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #6",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008018
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#5",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #5",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008018
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#4",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #4",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008018
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#3",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #3",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008018
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#2",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #2",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008018
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man#1",
+            "seriesTitle": "Ultimate Spider-Man (2024)",
+            "issueLabel": "Ultimate Spider-Man (2024) Issue #1",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288008018
+        },
+        {
+            "canonicalIssueKey": "uncanny-spider-man-2023-2024#5",
+            "seriesTitle": "Uncanny Spider-Man (2023-2024)",
+            "issueLabel": "Uncanny Spider-Man (2023-) #5",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1732106929608
+        },
+        {
+            "canonicalIssueKey": "uncanny-spider-man-2023-2024#4",
+            "seriesTitle": "Uncanny Spider-Man (2023-2024)",
+            "issueLabel": "Uncanny Spider-Man (2023-) #4",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706359585646
+        },
+        {
+            "canonicalIssueKey": "uncanny-spider-man-2023-2024#3",
+            "seriesTitle": "Uncanny Spider-Man (2023-2024)",
+            "issueLabel": "Uncanny Spider-Man (2023-) #3",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706358917288
+        },
+        {
+            "canonicalIssueKey": "uncanny-spider-man-2023-2024#2",
+            "seriesTitle": "Uncanny Spider-Man (2023-2024)",
+            "issueLabel": "Uncanny Spider-Man (2023-) #2",
+            "maxPageRead": 25,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1706358439155
+        },
+        {
+            "canonicalIssueKey": "uncanny-spider-man-2023-2024#1",
+            "seriesTitle": "Uncanny Spider-Man (2023-2024)",
+            "issueLabel": "Uncanny Spider-Man (2023-) #1",
+            "maxPageRead": 36,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703627519879
+        },
+        {
+            "canonicalIssueKey": "akira#1",
+            "seriesTitle": "Akira",
+            "issueLabel": "Akira Issue #1",
+            "maxPageRead": 15,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288068329
+        },
+        {
+            "canonicalIssueKey": "secret-invasion-2008-2009#7",
+            "seriesTitle": "Secret Invasion (2008-2009)",
+            "issueLabel": "Secret Invasion (2008) Issue #7",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1694719080759
+        },
+        {
+            "canonicalIssueKey": "secret-invasion-2008-2009#1",
+            "seriesTitle": "Secret Invasion (2008-2009)",
+            "issueLabel": "Secret Invasion (2008) Issue #1",
+            "maxPageRead": 15,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288073633
+        },
+        {
+            "canonicalIssueKey": "batman-beyond-the-white-knight-2022#2",
+            "seriesTitle": "Batman: Beyond the White Knight (2022-)",
+            "issueLabel": "Batman: Beyond the White Knight (2022-) #2",
+            "maxPageRead": 4,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288074963
+        },
+        {
+            "canonicalIssueKey": "batman-beyond-the-white-knight-2022#1",
+            "seriesTitle": "Batman: Beyond the White Knight (2022-)",
+            "issueLabel": "Batman: Beyond the White Knight (2022-) #1",
+            "maxPageRead": 37,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1707080322120
+        },
+        {
+            "canonicalIssueKey": "birthright#1",
+            "seriesTitle": "Birthright (1990)",
+            "issueLabel": "Birthright (1990) Full",
+            "maxPageRead": 35,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1688022739566
+        },
+        {
+            "canonicalIssueKey": "east-of-west#4",
+            "seriesTitle": "East Of West",
+            "issueLabel": "East Of West Issue #4",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288076364
+        },
+        {
+            "canonicalIssueKey": "east-of-west#3",
+            "seriesTitle": "East Of West",
+            "issueLabel": "East Of West Issue #3",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712861968477
+        },
+        {
+            "canonicalIssueKey": "east-of-west#2",
+            "seriesTitle": "East Of West",
+            "issueLabel": "East Of West Issue #2",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712861666310
+        },
+        {
+            "canonicalIssueKey": "east-of-west#1",
+            "seriesTitle": "East Of West",
+            "issueLabel": "East Of West Issue #1",
+            "maxPageRead": 40,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712860779627
+        },
+        {
+            "canonicalIssueKey": "inferno-girl-red#3",
+            "seriesTitle": "Inferno Girl Red",
+            "issueLabel": "Inferno Girl Red Issue #3",
+            "maxPageRead": 50,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712781988233
+        },
+        {
+            "canonicalIssueKey": "inferno-girl-red#2",
+            "seriesTitle": "Inferno Girl Red",
+            "issueLabel": "Inferno Girl Red Issue #2",
+            "maxPageRead": 56,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712781740267
+        },
+        {
+            "canonicalIssueKey": "inferno-girl-red#1",
+            "seriesTitle": "Inferno Girl Red",
+            "issueLabel": "Inferno Girl Red Issue #1",
+            "maxPageRead": 56,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712781267918
+        },
+        {
+            "canonicalIssueKey": "oblivion-song-by-kirkman-and-de-felici#1",
+            "seriesTitle": "Oblivion Song By Kirkman And De Felici (2018)",
+            "issueLabel": "Oblivion Song By Kirkman And De Felici (2018) #1",
+            "maxPageRead": 16,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288081438
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#29",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #27",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1725966880401
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#28",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #26-B",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712610016603
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#27",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #26",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712609496798
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#26",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #25-B",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712608832724
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#25",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #25",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712607809980
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#24",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #24",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712607284514
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#23",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #23",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712606827953
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#22",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #22",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712606504730
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#21",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #21",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712605779409
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#20",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #20",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712605154777
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#19",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #19",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712604779960
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#18",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #18",
+            "maxPageRead": 26,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712525834067
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#17",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #17",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712524417418
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#16",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #16",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712524004027
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#15",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #15",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712523633304
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#14",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #14",
+            "maxPageRead": 31,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712522603295
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#13",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #13",
+            "maxPageRead": 36,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712522285584
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#12",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #12",
+            "maxPageRead": 30,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712521629187
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#11",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #11",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712521011320
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#10",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #10",
+            "maxPageRead": 28,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712519191447
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#9",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #9",
+            "maxPageRead": 32,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712513670069
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#8",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #8",
+            "maxPageRead": 16,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712517075005
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#7",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #7",
+            "maxPageRead": 34,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712512873938
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#6",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #6",
+            "maxPageRead": 4,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712512442080
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#5",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #5",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288007997
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#4",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #4",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288007997
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#3",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #3",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288007997
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#2",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #2",
+            "maxPageRead": 0,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1798288007997
+        },
+        {
+            "canonicalIssueKey": "radiant-black-2021#1",
+            "seriesTitle": "Radiant Black (2021-)",
+            "issueLabel": "Radiant Black (2021-) #1",
+            "maxPageRead": 5,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1712512435407
+        },
+        {
+            "canonicalIssueKey": "spawn#2",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 22 (Part 2)",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704200221348
+        },
+        {
+            "canonicalIssueKey": "spawn#1",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 22 (Part 1)",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704199341262
+        },
+        {
+            "canonicalIssueKey": "spawn#7",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 7",
+            "maxPageRead": 8,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288087839
+        },
+        {
+            "canonicalIssueKey": "spawn#7",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn Issue #7",
+            "maxPageRead": 8,
+            "totalPages": 0,
+            "isRead": false,
+            "updatedAtEpochMs": 1798288087839
+        },
+        {
+            "canonicalIssueKey": "spawn#6",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 6",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704215792033
+        },
+        {
+            "canonicalIssueKey": "spawn#6",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn Issue #6",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704215792033
+        },
+        {
+            "canonicalIssueKey": "spawn#5",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 5",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704213755613
+        },
+        {
+            "canonicalIssueKey": "spawn#5",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn Issue #5",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704213755613
+        },
+        {
+            "canonicalIssueKey": "spawn#4",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 4",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704212980839
+        },
+        {
+            "canonicalIssueKey": "spawn#4",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn Issue #4",
+            "maxPageRead": 22,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704212980839
+        },
+        {
+            "canonicalIssueKey": "spawn#3",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 3",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704200857364
+        },
+        {
+            "canonicalIssueKey": "spawn#3",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn Issue #3",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704200857364
+        },
+        {
+            "canonicalIssueKey": "spawn#2",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 2",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704200221348
+        },
+        {
+            "canonicalIssueKey": "spawn#2",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn Issue #2",
+            "maxPageRead": 24,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704200221348
+        },
+        {
+            "canonicalIssueKey": "spawn#1",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn _Collection TPB 1",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704199341262
+        },
+        {
+            "canonicalIssueKey": "spawn#1",
+            "seriesTitle": "Spawn",
+            "issueLabel": "Spawn Issue #1",
+            "maxPageRead": 23,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1704199341262
+        },
+        {
+            "canonicalIssueKey": "ultimate-universe-2023#1",
+            "seriesTitle": "Ultimate Universe (2023-)",
+            "issueLabel": "Ultimate Universe (2023-) #1",
+            "maxPageRead": 38,
+            "totalPages": 0,
+            "isRead": true,
+            "updatedAtEpochMs": 1703717835422
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#1",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _Annual 3",
+            "maxPageRead": 2,
+            "totalPages": 31,
+            "isRead": false,
+            "updatedAtEpochMs": 1798289391559
+        }
+    ]
+}
