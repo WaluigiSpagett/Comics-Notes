@@ -4,7 +4,7 @@
     "comicSlug": "ultimate-spider-man-2000-2011-issue-23__56b836",
     "authorId": "4e56538c-d",
     "authorName": "Will",
-    "updatedAtEpochMs": 1798307775735,
+    "updatedAtEpochMs": 1798307781896,
     "notes": [
         {
             "id": "0f28be11-9c4f-4a29-90ab-77b199e2b749",
@@ -15,8 +15,8 @@
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #0.5",
             "pageIndex": 0,
-            "xNorm": 0.3984375,
-            "yNorm": 0.5293217,
+            "xNorm": 0.17803015,
+            "yNorm": 0.090271816,
             "widthNorm": 0.44,
             "pageVisualHash": 19788879379390929,
             "patchVisualHash": -5475018913834972822,
@@ -26,7 +26,7 @@
             "body": "hi baby go ahead and read",
             "inkStrokes": [],
             "createdAtEpochMs": 1798307765281,
-            "updatedAtEpochMs": 1798307765281,
+            "updatedAtEpochMs": 1798307778147,
             "deletedAtEpochMs": null
         },
         {
@@ -38,8 +38,8 @@
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #0.5",
             "pageIndex": 0,
-            "xNorm": 0.54464287,
-            "yNorm": 0.6798797,
+            "xNorm": 0.2957974,
+            "yNorm": 0.41703418,
             "widthNorm": 0.44,
             "pageVisualHash": 19788879379390929,
             "patchVisualHash": 4613973003659714579,
@@ -676,7 +676,7 @@
                 }
             ],
             "createdAtEpochMs": 1798307775735,
-            "updatedAtEpochMs": 1798307775735,
+            "updatedAtEpochMs": 1798307781896,
             "deletedAtEpochMs": null
         }
     ],
