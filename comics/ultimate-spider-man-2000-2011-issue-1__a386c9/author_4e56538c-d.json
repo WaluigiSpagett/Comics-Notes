@@ -4,7 +4,7 @@
     "comicSlug": "ultimate-spider-man-2000-2011-issue-1__a386c9",
     "authorId": "4e56538c-d",
     "authorName": "Will",
-    "updatedAtEpochMs": 1798288411622,
+    "updatedAtEpochMs": 1798289403292,
     "notes": [
         {
             "id": "7abd50d3-173e-4fa7-9e2a-48382f132fb3",
@@ -30,6 +30,20 @@
             "deletedAtEpochMs": null
         }
     ],
-    "replies": [],
+    "replies": [
+        {
+            "id": "90cfce94-e559-4999-83eb-f3aa3cebb097",
+            "noteId": "938a9308-0d8a-49da-ab08-29fd532b95a7",
+            "partyId": "9ba7564b-b01",
+            "comicSlug": "ultimate-spider-man-2000-2011-issue-1__a386c9",
+            "authorId": "4e56538c-d",
+            "authorName": "Will",
+            "authorColorHex": 4292421158,
+            "body": "cutie pie z",
+            "createdAtEpochMs": 1798289403292,
+            "updatedAtEpochMs": 1798289403292,
+            "deletedAtEpochMs": null
+        }
+    ],
     "reactions": []
 }
