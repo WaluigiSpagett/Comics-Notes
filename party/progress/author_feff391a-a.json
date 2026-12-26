@@ -3,16 +3,16 @@
     "partyId": "9ba7564b-b01",
     "authorId": "feff391a-a",
     "authorName": "Mya <3",
-    "updatedAtEpochMs": 1798306774090,
+    "updatedAtEpochMs": 1798307575409,
     "comics": [
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#1",
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) _Annual 1",
-            "maxPageRead": 1,
+            "maxPageRead": 34,
             "totalPages": 35,
-            "isRead": false,
-            "updatedAtEpochMs": 1798306774090
+            "isRead": true,
+            "updatedAtEpochMs": 1798307575409
         }
     ]
 }
