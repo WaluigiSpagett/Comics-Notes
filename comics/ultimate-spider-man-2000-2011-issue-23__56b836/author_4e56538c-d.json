@@ -4,7 +4,7 @@
     "comicSlug": "ultimate-spider-man-2000-2011-issue-23__56b836",
     "authorId": "4e56538c-d",
     "authorName": "Will",
-    "updatedAtEpochMs": 1798307781896,
+    "updatedAtEpochMs": 1798379820322,
     "notes": [
         {
             "id": "0f28be11-9c4f-4a29-90ab-77b199e2b749",
@@ -677,6 +677,29 @@
             ],
             "createdAtEpochMs": 1798307775735,
             "updatedAtEpochMs": 1798307781896,
+            "deletedAtEpochMs": null
+        },
+        {
+            "id": "1ea49ad4-825e-4f4f-ad3c-079b19c41aa7",
+            "partyId": "9ba7564b-b01",
+            "comicSlug": "ultimate-spider-man-2000-2011-issue-23__56b836",
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#23",
+            "fileFingerprint": null,
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) Issue #0.5",
+            "pageIndex": 22,
+            "xNorm": 0.45709157,
+            "yNorm": 0.659716,
+            "widthNorm": 0.44,
+            "pageVisualHash": 8830031104655524053,
+            "patchVisualHash": -1798897694027884338,
+            "authorId": "4e56538c-d",
+            "authorName": "Will",
+            "authorColorHex": 4292421158,
+            "body": "what the freak she is like 15",
+            "inkStrokes": [],
+            "createdAtEpochMs": 1798379820322,
+            "updatedAtEpochMs": 1798379820322,
             "deletedAtEpochMs": null
         }
     ],
