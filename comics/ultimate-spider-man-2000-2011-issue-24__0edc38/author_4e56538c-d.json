@@ -4,7 +4,7 @@
     "comicSlug": "ultimate-spider-man-2000-2011-issue-24__0edc38",
     "authorId": "4e56538c-d",
     "authorName": "Will",
-    "updatedAtEpochMs": 1798403106364,
+    "updatedAtEpochMs": 1798403108293,
     "notes": [
         {
             "id": "ea5dcf1a-e44b-4458-9bbb-3c3a317ba8c7",
@@ -6253,8 +6253,8 @@
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #1",
             "pageIndex": 10,
-            "xNorm": 0.12792057,
-            "yNorm": 0.73947966,
+            "xNorm": 0.02,
+            "yNorm": 0.46427736,
             "widthNorm": 0.44,
             "pageVisualHash": 25092424772311808,
             "patchVisualHash": 5199875853089609816,
@@ -6491,7 +6491,7 @@
                 }
             ],
             "createdAtEpochMs": 1798403106364,
-            "updatedAtEpochMs": 1798403106364,
+            "updatedAtEpochMs": 1798403108293,
             "deletedAtEpochMs": null
         }
     ],
