@@ -4,7 +4,7 @@
     "comicSlug": "ultimate-spider-man-2000-2011-issue-25__bc9744",
     "authorId": "feff391a-a",
     "authorName": "Mya <3",
-    "updatedAtEpochMs": 1798411692155,
+    "updatedAtEpochMs": 1798411801360,
     "notes": [],
     "replies": [],
     "reactions": [
@@ -16,6 +16,16 @@
             "authorName": "Mya <3",
             "emoji": "😂",
             "updatedAtEpochMs": 1798411692155,
+            "removed": false
+        },
+        {
+            "noteId": "cc8f7167-f8eb-4254-a732-d76f9a311698",
+            "partyId": "9ba7564b-b01",
+            "comicSlug": "ultimate-spider-man-2000-2011-issue-25__bc9744",
+            "authorId": "feff391a-a",
+            "authorName": "Mya <3",
+            "emoji": "❤️",
+            "updatedAtEpochMs": 1798411801360,
             "removed": false
         }
     ]
