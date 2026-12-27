@@ -3,7 +3,7 @@
     "partyId": "9ba7564b-b01",
     "authorId": "4e56538c-d",
     "authorName": "Will",
-    "updatedAtEpochMs": 1798405589957,
+    "updatedAtEpochMs": 1798405646467,
     "comics": [
         {
             "canonicalIssueKey": "berserk#0.01",
@@ -4425,13 +4425,22 @@
             "updatedAtEpochMs": 1703717835422
         },
         {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#25",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) Issue #2",
+            "maxPageRead": 1,
+            "totalPages": 24,
+            "isRead": false,
+            "updatedAtEpochMs": 1798405646467
+        },
+        {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#24",
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #1",
-            "maxPageRead": 43,
+            "maxPageRead": 45,
             "totalPages": 46,
-            "isRead": false,
-            "updatedAtEpochMs": 1798405589957
+            "isRead": true,
+            "updatedAtEpochMs": 1798405642951
         },
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#23",
