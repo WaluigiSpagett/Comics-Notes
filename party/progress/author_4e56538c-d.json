@@ -3,7 +3,7 @@
     "partyId": "9ba7564b-b01",
     "authorId": "4e56538c-d",
     "authorName": "Will",
-    "updatedAtEpochMs": 1798390301113,
+    "updatedAtEpochMs": 1798400819088,
     "comics": [
         {
             "canonicalIssueKey": "berserk#0.01",
@@ -2580,7 +2580,7 @@
             "updatedAtEpochMs": 1693165889074
         },
         {
-            "canonicalIssueKey": "walking-dead#2003",
+            "canonicalIssueKey": "walking-dead#special-tyreese-special",
             "seriesTitle": "The Walking Dead (2003)",
             "issueLabel": "Special - Tyreese Special",
             "maxPageRead": 0,
@@ -2589,7 +2589,7 @@
             "updatedAtEpochMs": 1798288008027
         },
         {
-            "canonicalIssueKey": "walking-dead#2003",
+            "canonicalIssueKey": "walking-dead#special-the-governor-special",
             "seriesTitle": "The Walking Dead (2003)",
             "issueLabel": "Special - The Governor Special",
             "maxPageRead": 0,
@@ -2598,7 +2598,7 @@
             "updatedAtEpochMs": 1798288008027
         },
         {
-            "canonicalIssueKey": "walking-dead#2003",
+            "canonicalIssueKey": "walking-dead#special-michonne-special",
             "seriesTitle": "The Walking Dead (2003)",
             "issueLabel": "Special - Michonne Special",
             "maxPageRead": 0,
@@ -2625,7 +2625,7 @@
             "updatedAtEpochMs": 1798288008027
         },
         {
-            "canonicalIssueKey": "walking-dead#2003",
+            "canonicalIssueKey": "walking-dead#all-out-war-artist-proof-edition",
             "seriesTitle": "The Walking Dead (2003)",
             "issueLabel": "All Out War Artist Proof Edition",
             "maxPageRead": 1,
@@ -3129,7 +3129,7 @@
             "updatedAtEpochMs": 1798288008029
         },
         {
-            "canonicalIssueKey": "ultimates-by-al-ewing-the-complete-collection#2021",
+            "canonicalIssueKey": "ultimates-by-al-ewing-the-complete-collection#omnibus",
             "seriesTitle": "Ultimates By Al Ewing: The Complete Collection (2021)",
             "issueLabel": "#Omnibus",
             "maxPageRead": 54,
@@ -3417,7 +3417,7 @@
             "updatedAtEpochMs": 1798288008030
         },
         {
-            "canonicalIssueKey": "dune-the-official-movie-graphic-novel#2022",
+            "canonicalIssueKey": "dune-the-official-movie-graphic-novel#gn",
             "seriesTitle": "Dune: The Official Movie Graphic Novel (2022)",
             "issueLabel": "#GN",
             "maxPageRead": 12,
@@ -3891,7 +3891,7 @@
             "maxPageRead": 15,
             "totalPages": 0,
             "isRead": false,
-            "updatedAtEpochMs": 1798288068329
+            "updatedAtEpochMs": 1798400819088
         },
         {
             "canonicalIssueKey": "secret-invasion-2008-2009#7",
@@ -4437,10 +4437,10 @@
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#23",
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #0.5",
-            "maxPageRead": 22,
+            "maxPageRead": 23,
             "totalPages": 24,
-            "isRead": false,
-            "updatedAtEpochMs": 1798390301113
+            "isRead": true,
+            "updatedAtEpochMs": 1798400502441
         },
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#22",
