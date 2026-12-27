@@ -4,7 +4,7 @@
     "comicSlug": "ultimate-spider-man-2000-2011-issue-23__56b836",
     "authorId": "4e56538c-d",
     "authorName": "Will",
-    "updatedAtEpochMs": 1798379820322,
+    "updatedAtEpochMs": 1798390279318,
     "notes": [
         {
             "id": "0f28be11-9c4f-4a29-90ab-77b199e2b749",
@@ -704,5 +704,16 @@
         }
     ],
     "replies": [],
-    "reactions": []
+    "reactions": [
+        {
+            "noteId": "1ea49ad4-825e-4f4f-ad3c-079b19c41aa7",
+            "partyId": "9ba7564b-b01",
+            "comicSlug": "ultimate-spider-man-2000-2011-issue-23__56b836",
+            "authorId": "4e56538c-d",
+            "authorName": "Will",
+            "emoji": "🤯",
+            "updatedAtEpochMs": 1798390279318,
+            "removed": false
+        }
+    ]
 }
