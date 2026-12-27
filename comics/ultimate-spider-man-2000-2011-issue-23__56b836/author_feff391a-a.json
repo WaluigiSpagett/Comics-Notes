@@ -1,0 +1,25 @@
+{
+    "schemaVersion": 1,
+    "partyId": "9ba7564b-b01",
+    "comicSlug": "ultimate-spider-man-2000-2011-issue-23__56b836",
+    "authorId": "feff391a-a",
+    "authorName": "Mya <3",
+    "updatedAtEpochMs": 1798390054749,
+    "notes": [],
+    "replies": [
+        {
+            "id": "f29f67aa-fde9-4d72-9bd5-d27fc8f665cf",
+            "noteId": "1ea49ad4-825e-4f4f-ad3c-079b19c41aa7",
+            "partyId": "9ba7564b-b01",
+            "comicSlug": "ultimate-spider-man-2000-2011-issue-23__56b836",
+            "authorId": "feff391a-a",
+            "authorName": "Mya <3",
+            "authorColorHex": 4292552567,
+            "body": "ahhh and Spiderman is on her undies lmao",
+            "createdAtEpochMs": 1798390054749,
+            "updatedAtEpochMs": 1798390054749,
+            "deletedAtEpochMs": null
+        }
+    ],
+    "reactions": []
+}
