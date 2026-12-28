@@ -3,7 +3,7 @@
     "partyId": "9ba7564b-b01",
     "authorId": "4e56538c-d",
     "authorName": "Will",
-    "updatedAtEpochMs": 1798404537284,
+    "updatedAtEpochMs": 1798409969262,
     "comics": [
         {
             "canonicalIssueKey": "berserk#0.01",
@@ -4425,13 +4425,40 @@
             "updatedAtEpochMs": 1703717835422
         },
         {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#27",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) Issue #4",
+            "maxPageRead": 8,
+            "totalPages": 23,
+            "isRead": false,
+            "updatedAtEpochMs": 1798409969262
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#26",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) Issue #3",
+            "maxPageRead": 22,
+            "totalPages": 23,
+            "isRead": true,
+            "updatedAtEpochMs": 1798409904670
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#25",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) Issue #2",
+            "maxPageRead": 23,
+            "totalPages": 24,
+            "isRead": true,
+            "updatedAtEpochMs": 1798409605252
+        },
+        {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#24",
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #1",
-            "maxPageRead": 6,
+            "maxPageRead": 45,
             "totalPages": 46,
-            "isRead": false,
-            "updatedAtEpochMs": 1798404537284
+            "isRead": true,
+            "updatedAtEpochMs": 1798405642951
         },
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#23",
@@ -4630,6 +4657,15 @@
             "totalPages": 100,
             "isRead": true,
             "updatedAtEpochMs": 1798303654223
+        },
+        {
+            "canonicalIssueKey": "ultimate-spider-man-2000-2011#1",
+            "seriesTitle": "Ultimate Spider-Man (2000-2011)",
+            "issueLabel": "Ultimate Spider-Man (2000) _Annual 3",
+            "maxPageRead": 30,
+            "totalPages": 31,
+            "isRead": true,
+            "updatedAtEpochMs": 1798402569278
         },
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#1",
