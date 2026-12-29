@@ -4428,8 +4428,8 @@
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#27",
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #4",
-            "maxPageRead": 0,
-            "totalPages": 0,
+            "maxPageRead": 8,
+            "totalPages": 23,
             "isRead": true,
             "updatedAtEpochMs": 1798448505339
         },
@@ -4437,8 +4437,8 @@
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#26",
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #3",
-            "maxPageRead": 0,
-            "totalPages": 0,
+            "maxPageRead": 22,
+            "totalPages": 23,
             "isRead": true,
             "updatedAtEpochMs": 1798448504511
         },
@@ -4446,8 +4446,8 @@
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#25",
             "seriesTitle": "Ultimate Spider-Man (2000-2011)",
             "issueLabel": "Ultimate Spider-Man (2000) Issue #2",
-            "maxPageRead": 0,
-            "totalPages": 0,
+            "maxPageRead": 23,
+            "totalPages": 24,
             "isRead": true,
             "updatedAtEpochMs": 1798448504025
         },
