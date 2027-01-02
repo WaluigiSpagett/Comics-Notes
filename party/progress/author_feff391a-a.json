@@ -3,7 +3,7 @@
     "partyId": "9ba7564b-b01",
     "authorId": "feff391a-a",
     "authorName": "Mya <3",
-    "updatedAtEpochMs": 1798571983187,
+    "updatedAtEpochMs": 1798909458375,
     "comics": [
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#26",
@@ -12,7 +12,7 @@
             "maxPageRead": 2,
             "totalPages": 23,
             "isRead": false,
-            "updatedAtEpochMs": 1798571983187
+            "updatedAtEpochMs": 1798909458375
         },
         {
             "canonicalIssueKey": "ultimate-spider-man-2000-2011#25",
